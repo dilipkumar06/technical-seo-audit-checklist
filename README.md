@@ -2,7 +2,7 @@
 
 What I check when a site is not showing up properly in Google. Start with P1.
 
-Need this done for you? [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar01/).
+Need this done for you? [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar06/).
 
 P1 = blocks search visibility, P2 = weakens it, P3 = polish.
 
@@ -55,4 +55,4 @@ Google Search Console, PageSpeed Insights, Screaming Frog SEO Spider, Rich Resul
 
 **Free:** stuck using this checklist? [Open an issue](https://github.com/dilipkumar06/technical-seo-audit-checklist/issues) and describe what happened. I'll help you there.
 
-**Done for you:** Want a full technical SEO audit with a prioritised fix list? I can do it. I've worked in SEO since 2020. [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar01/) with your website address, and I'll suggest a package and quote.
+**Done for you:** Want a full technical SEO audit with a prioritised fix list? I can do it. I've worked in SEO since 2020. [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar06/) with your website address, and I'll suggest a package and quote.
